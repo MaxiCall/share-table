@@ -1,0 +1,163 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+ion-content {
+  --background: #f6efe3;
+  --padding-top: 0;
+  --padding-bottom: 0;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+.invite-wrapper {
+  min-height: 100vh;
+  background: #f6efe3;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.invite-card {
+  width: 100%;
+  max-width: none;
+  min-height: calc(100vh - 0px);
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none !important;
+  background: #fff !important;
+}
+
+.invite-header {
+  background: #16212b;
+  padding: 24px 20px 20px;
+}
+
+.invite-title {
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  font-size: 1.6em;
+  font-weight: 700;
+  margin: 0;
+}
+
+.invite-emoji {
+  margin-left: 2px;
+}
+
+.invite-subtitle {
+  color: #b7c0c7;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85em;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.invite-body {
+  padding: 24px 20px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.no-padding {
+  padding: 0;
+  margin: 0;
+}
+
+/* ===== Table cards ===== */
+.table-card {
+  border: 1px solid #ececec;
+  border-radius: 20px;
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease;
+}
+
+.table-card:hover {
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.table-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.2em;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+}
+
+.table-schedule {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95em;
+  color: #8a8a8a;
+  margin: 0 0 12px;
+}
+
+/* ===== Badges ===== */
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #efdec5;
+  color: #4a3c28;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.85em;
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.badge-icon {
+  font-size: 0.95em;
+}
+
+.tier-badge {
+  display: inline-flex;
+  align-items: center;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.85em;
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.tier-green {
+  background: #3f7a3f;
+}
+
+.tier-teal {
+  background: #3f8f8f;
+}
+
+.tier-orange {
+  background: #d68a3c;
+}
+
+/* ===== Filter button ===== */
+.filter-btn {
+  width: 100%;
+  background: transparent;
+  color: #d68a3c;
+  border: 2px solid #d68a3c;
+  border-radius: 16px;
+  padding: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1em;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.filter-btn:hover {
+  background: rgba(214, 138, 60, 0.08);
+}

@@ -1,0 +1,31 @@
+<ion-content class="ion-no-padding">
+  <div class="invite-wrapper">
+    <ion-card class="invite-card">
+      <div class="invite-header">
+        <ion-card-title class="invite-title">Host a table</ion-card-title>
+        <p class="invite-subtitle">{{ userLevel }}</p>
+      </div>
+
+      <ion-card-content class="invite-body no-padding">
+        <ng-container *ngFor="let tier of tiers">
+
+          <div class="tier-card" [class.locked]="!tier.unlocked" (click)="selectTier(tier)">
+            <div class="tier-row">
+              <span class="tier-icon">{{ tier.icon }}</span>
+              <span class="tier-title">{{ tier.title }}</span>
+            </div>
+            <p class="tier-meta">
+              {{ tier.code }}<ng-container *ngIf="tier.status"> · {{ tier.status }}</ng-container>
+            </p>
+          </div>
+
+          <div class="unlock-row" *ngIf="!tier.unlocked">
+            <span class="lock-icon">🔒</span>
+            <span class="unlock-label">{{ tier.unlockLabel }}</span>
+          </div>
+
+        </ng-container>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

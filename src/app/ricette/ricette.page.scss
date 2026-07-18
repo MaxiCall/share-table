@@ -1,0 +1,156 @@
+:host {
+  --dark-bg: #16212b;
+  --cream-bg: #f6efe3;
+  --badge-bg: #efdec5;
+  --badge-text: #4a3c28;
+  --orange: #e08a3c;
+  --menu-border: #ececec;
+}
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+ion-content {
+  --background: var(--cream-bg);
+  --padding-top: 0;
+  --padding-bottom: 0;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+.invite-wrapper {
+  min-height: 100vh;
+  background: var(--cream-bg);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.eyebrow {
+  display: none;
+}
+
+.invite-card {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none !important;
+  background: #fff !important;
+}
+
+.invite-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #16212b;
+  padding: 20px 20px 20px;
+  position: relative;
+}
+
+.invite-header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #e8583c, #d6337f, #7b4fd1, #3f8fd6, #4caf7a);
+}
+
+.invite-title {
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  font-size: 1.6em;
+  font-weight: 700;
+  margin: 0;
+}
+
+.invite-emoji {
+  margin-right: 4px;
+}
+
+.invite-host {
+  color: #b7c0c7;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85em;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.invite-body {
+  padding: 20px !important;
+}
+
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.85em;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.menu-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.15em;
+  margin: 0 0 12px;
+}
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.menu-item {
+  border: 1px solid var(--menu-border);
+  border-radius: 16px;
+  padding: 12px 16px;
+}
+
+.menu-item-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1em;
+  margin: 0 0 2px;
+  color: #1a1a1a;
+}
+
+.menu-item-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85em;
+  color: #8a8a8a;
+  margin: 0;
+}
+
+.reserve-btn {
+  width: 100%;
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  padding: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1em;
+  cursor: pointer;
+}

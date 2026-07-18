@@ -1,0 +1,69 @@
+<ion-content class="chat-content" scrollY="false">
+  <div class="chat-wrapper">
+
+    <div class="chat-header">
+      <button class="back-btn" (click)="goBack()">‹</button>
+      <div class="header-text">
+        <h1 class="event-title">{{ eventTitle }}</h1>
+        <p class="event-meta">{{ eventMeta }}</p>
+      </div>
+      <button class="menu-btn">⋯</button>
+    </div>
+
+    <div class="chat-scroll">
+
+      <ng-container *ngFor="let msg of messages">
+
+        <div class="bubble system" *ngIf="msg.type === 'system'">
+          {{ msg.text }}
+        </div>
+
+        <div class="bubble guest" *ngIf="msg.type === 'guest'">
+          <p class="bubble-author">{{ msg.author }}</p>
+          <p class="bubble-text">{{ msg.text }}</p>
+        </div>
+
+        <div class="bubble host" *ngIf="msg.type === 'host'">
+          <p class="bubble-author">{{ msg.author }} · {{ msg.authorTag }}</p>
+          <p class="bubble-text">{{ msg.text }}</p>
+        </div>
+
+        <div class="bubble own" *ngIf="msg.type === 'own'">
+          {{ msg.text }}
+        </div>
+
+      </ng-container>
+
+      <div class="icebreaker-card" *ngIf="!icebreakerAnswered">
+        <p class="icebreaker-label">🧑‍🍳 {{ currentIcebreaker.label }}</p>
+        <p class="icebreaker-question">"{{ currentIcebreaker.question }}"</p>
+        <div class="icebreaker-actions">
+          <button class="ice-btn answer" (click)="answerIcebreaker()">Answer</button>
+          <button class="ice-btn shuffle" (click)="shuffleIcebreaker()">Shuffle ↻</button>
+        </div>
+      </div>
+
+      <div class="checkin-banner" *ngIf="showCheckinBanner">
+        <span class="checkin-icon">📍</span>
+        <p class="checkin-text">
+          <strong>Check-in opens 30 min before.</strong> Tap "I've arrived" on your event card so Amina knows you're safe.
+        </p>
+      </div>
+
+      <div #scrollAnchor></div>
+    </div>
+
+    <div class="chat-input-bar">
+      <button class="plus-btn">+</button>
+      <input
+        class="chat-input"
+        type="text"
+        placeholder="Scrivi un messaggio..."
+        [(ngModel)]="draft"
+        (keyup.enter)="sendMessage()"
+      />
+      <button class="send-btn" (click)="sendMessage()">➤</button>
+    </div>
+
+  </div>
+</ion-content>

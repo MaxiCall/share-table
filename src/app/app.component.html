@@ -1,0 +1,32 @@
+<div class="ion-page" id="main-content">
+  <ion-content class="main-content">
+    <ion-router-outlet [animated]="false"></ion-router-outlet>
+  </ion-content>
+
+  <div class="bottom-menu" *ngIf="!isLaunchScreen()">
+    <button class="menu-btn" [class.active]="isActive('/discover')" (click)="navigateTo('/discover')">
+      <span class="menu-icon">🧭</span>
+      <span class="menu-label">discover</span>
+    </button>
+
+    <button class="menu-btn" [class.active]="isActive('/ricette')" (click)="navigateTo('/ricette')">
+      <span class="menu-icon">📅</span>
+      <span class="menu-label">mytables</span>
+    </button>
+
+    <button class="menu-btn host-btn" [class.active]="isActive('/create')" (click)="navigateTo('/create')">
+      <span class="host-circle">+</span>
+      <span class="menu-label">host</span>
+    </button>
+
+    <button class="menu-btn" [class.active]="isActive('/chat')" (click)="navigateTo('/chat')">
+      <span class="menu-icon">💬</span>
+      <span class="menu-label">chat</span>
+    </button>
+
+    <button class="menu-btn" [class.active]="isActive('/semi')" (click)="navigateTo('/semi')">
+      <span class="menu-icon">🙂</span>
+      <span class="menu-label">profile</span>
+    </button>
+  </div>
+</div>

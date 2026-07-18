@@ -1,0 +1,45 @@
+<div class="invite-wrapper">
+  <ion-card class="invite-card">
+    <div class="invite-header">
+      <ion-card-title class="invite-title">
+        {{ hostName }} · {{ hostTitle }}
+      </ion-card-title>
+    </div>
+
+    <ion-card-content class="invite-body no-padding">
+
+      <div class="avatar-block">
+        <div class="avatar-ring">
+          <span class="avatar-emoji">{{ avatarEmoji }}</span>
+        </div>
+        <p class="level-label">{{ level }}</p>
+      </div>
+
+      <div class="progress-block">
+        <div class="progress-track">
+          <div class="progress-fill" [style.width.%]="progressPercent"></div>
+        </div>
+        <p class="xp-label">{{ xpRemainingLabel }}</p>
+      </div>
+
+      <div class="section-block">
+        <h3 class="section-heading">Food badges earned</h3>
+        <div class="badges-row">
+          <span class="badge" *ngFor="let b of foodBadges">
+            <span class="badge-icon">{{ b.icon }}</span>{{ b.label }}
+          </span>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <h3 class="section-heading">Verifications</h3>
+        <div class="badges-row">
+          <span class="badge verification-badge" *ngFor="let v of verifications">
+            <span class="badge-icon">✓</span>{{ v }}
+          </span>
+        </div>
+      </div>
+
+    </ion-card-content>
+  </ion-card>
+</div>

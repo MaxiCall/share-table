@@ -1,0 +1,32 @@
+<ion-content class="ion-no-padding">
+  <div class="invite-wrapper">
+    <ion-card class="invite-card">
+      <div class="invite-header">
+        <ion-card-title class="invite-title">
+          Tables near you <span class="invite-emoji">🍽️</span>
+        </ion-card-title>
+        <p class="invite-subtitle">{{ locationLabel }}</p>
+      </div>
+
+      <ion-card-content class="invite-body no-padding">
+
+        <div class="table-card" *ngFor="let table of tables" (click)="openTable(table)">
+          <h3 class="table-title">{{ table.title }}</h3>
+          <p class="table-schedule">{{ table.schedule }}</p>
+
+          <div class="badges-row">
+            <span class="tier-badge" [ngClass]="'tier-' + table.tierColor">{{ table.tierCode }}</span>
+            <span class="badge" *ngFor="let b of table.badges">
+              <span class="badge-icon">{{ b.icon }}</span>{{ b.label }}
+            </span>
+          </div>
+        </div>
+
+        <button class="filter-btn" (click)="openFilters()">
+          Filter: diet · cuisine · tier
+        </button>
+
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

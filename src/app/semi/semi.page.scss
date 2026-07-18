@@ -1,0 +1,190 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+ion-content {
+  --background: #f6efe3;
+  --padding-top: 0;
+  --padding-bottom: 0;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+.invite-wrapper {
+  min-height: 100vh;
+  background: #f6efe3;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.invite-card {
+  width: 100%;
+  max-width: none;
+  min-height: calc(100vh - 0px);
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none !important;
+  background: #fff !important;
+}
+
+.invite-header {
+  background: #16212b;
+  padding: 24px 20px 20px;
+}
+
+.invite-title {
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  font-size: 1.6em;
+  font-weight: 700;
+  margin: 0;
+}
+
+.invite-body {
+  padding: 28px 20px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.no-padding {
+  padding: 0;
+  margin: 0;
+}
+
+/* ===== Avatar ===== */
+.avatar-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar-ring {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(
+    from 0deg,
+    #e8583c,
+    #d6337f,
+    #7b4fd1,
+    #3f8fd6,
+    #4caf7a,
+    #e8583c
+  );
+  padding: 6px;
+}
+
+.avatar-ring::before {
+  content: '';
+}
+
+.avatar-ring {
+  position: relative;
+}
+
+.avatar-emoji {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.2em;
+}
+
+.level-label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.15em;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+/* ===== Progress ===== */
+.progress-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #ececec;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #e8583c,
+    #d6337f,
+    #7b4fd1,
+    #3f8fd6,
+    #4caf7a
+  );
+  transition: width 0.3s ease;
+}
+
+.xp-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1em;
+  color: #8a8a8a;
+  margin: 0;
+  text-align: center;
+}
+
+/* ===== Sections ===== */
+.section-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.15em;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #efdec5;
+  color: #4a3c28;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.9em;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.badge-icon {
+  font-size: 0.95em;
+}
+
+.verification-badge {
+  background: #efdec5;
+}
